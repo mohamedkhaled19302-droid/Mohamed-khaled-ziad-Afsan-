@@ -1,0 +1,8 @@
+{
+  "name": "Quran Reels Creator",
+  "description": "A professional web application for generating short Quranic reels with high-quality recitations, natural background videos from Pexels, and synchronized Arabic text overlays.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
